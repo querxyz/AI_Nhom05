@@ -56,7 +56,6 @@ AI_Nhom05/
 ├─ src/audit_labels.py                           # rà nhãn nghi vấn trên val/test
 ├─ results/ket_qua_val_6_luot.csv                # kết quả 6 lượt trên val
 ├─ results/ket_qua_val_theo_lop.csv              # chỉ số theo lớp trên val
-├─ figures/                                      # hình vẽ dùng trong báo cáo
 └─ report/                                       # báo cáo cuối (.docx, .pdf)
 ```
 
