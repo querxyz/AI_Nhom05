@@ -1,0 +1,11 @@
+# Môi trường đã chạy (Google Colab, GPU Tesla T4):
+#   Python 3.13.18 · PyTorch 2.14.1+cu130 · Ultralytics 8.4.236 · OpenCV 4.14.0
+
+ultralytics==8.4.236
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+pyyaml
