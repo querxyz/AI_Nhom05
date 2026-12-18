@@ -1,0 +1,24 @@
+# Kết quả huấn luyện, trọng số (nặng — để trên Google Drive)
+runs/
+*.pt
+*.onnx
+*.engine
+
+# Dữ liệu
+merged/
+*.zip
+
+# Video
+videos/
+videos_h264/
+*.mp4
+*.mov
+*.MOV
+*.avi
+
+# Cache / hệ điều hành
+*.cache
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+audit.csv
