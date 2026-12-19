@@ -56,7 +56,7 @@ AI_Nhom05/
 ├─ src/audit_labels.py                           # rà nhãn nghi vấn trên val/test
 ├─ results/ket_qua_val_6_luot.csv                # kết quả 6 lượt trên val
 ├─ results/ket_qua_val_theo_lop.csv              # chỉ số theo lớp trên val
-└─ report/                                       # báo cáo cuối (.docx, .pdf)
+└─ report/TTNT_Nhom5_IT6094002.docx              # báo cáo cuối (.docx)
 ```
 
 ## Dữ liệu và mô hình nặng (Google Drive)
