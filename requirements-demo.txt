@@ -1,0 +1,9 @@
+# Windows x64, Python 3.11 - 3.14. run_demo.bat installs the CPU wheels first.
+torch==2.10.0
+torchvision==0.25.0
+ultralytics==8.4.236
+gradio==6.34.0
+numpy==2.3.5
+opencv-python==4.13.0.92
+Pillow>=11,<13
+httpx[socks]>=0.28,<1
